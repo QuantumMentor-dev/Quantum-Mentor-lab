@@ -1,0 +1,454 @@
+/* =========================================================
+   responsive.css — Responsive Breakpoints
+   Quantum Mentor-Lab
+   ========================================================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 992px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-panel {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .clear-search-btn {
+    width: 100%;
+  }
+
+  .project-search-input {
+    min-height: 50px;
+  }
+
+  .search-suggestions {
+    justify-content: flex-start;
+  }
+
+  .search-suggestion {
+    font-size: 0.78rem;
+  }
+
+  .filter-section {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .filter-buttons {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .filter-btn {
+    font-size: 0.78rem;
+    padding: 8px 11px;
+  }
+
+  .active-filter-row {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .reset-all-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .project-card-top {
+    align-items: center;
+  }
+
+  .project-actions {
+    flex-direction: column;
+  }
+
+  .project-actions .btn {
+    width: 100%;
+  }
+}
+
+/* ── Hero Section Responsiveness ───────────────────────── */
+@media (max-width: 992px) {
+  .hero-wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    max-width: 620px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 100px 0 56px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 12vw, 3.4rem);
+  }
+
+  .hero-description {
+    font-size: 0.98rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+/* ── Stats Section Responsiveness ──────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 992px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Search Bar Mobile Design ──────────────────────────── */
+@media (max-width: 640px) {
+  .search-panel {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .project-search-input {
+    width: 100%;
+    min-height: 50px;
+    font-size: 0.94rem;
+  }
+
+  .clear-search-btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .search-suggestions {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .search-suggestion {
+    font-size: 0.78rem;
+    padding: 8px 10px;
+  }
+
+  .search-result-info {
+    text-align: left;
+  }
+}
+
+/* ── Filter Buttons Mobile Design ──────────────────────── */
+@media (max-width: 640px) {
+  .filter-section {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .filter-buttons {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .filter-btn {
+    font-size: 0.78rem;
+    padding: 8px 11px;
+    min-height: 38px;
+  }
+
+  .filter-count {
+    min-width: 20px;
+    height: 20px;
+    font-size: 0.68rem;
+  }
+
+  .active-filter-row {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .reset-all-btn {
+    width: 100%;
+  }
+}
+
+/* ── Project Card Grid Responsiveness ──────────────────── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 992px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .project-card {
+    padding: 18px;
+    border-radius: 20px;
+    min-height: auto;
+  }
+
+  .project-card-top {
+    align-items: center;
+  }
+
+  .project-logo-wrap {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+  }
+
+  .project-logo {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* ── Homepage Section Spacing ──────────────────────────── */
+.section,
+.detail-section {
+  padding: 70px 0;
+}
+
+@media (max-width: 768px) {
+  .section,
+  .detail-section {
+    padding: 54px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section,
+  .detail-section {
+    padding: 42px 0;
+  }
+}
+
+/* ── Project Detail Page Responsiveness ────────────────── */
+@media (max-width: 992px) {
+  .project-detail-hero-wrapper {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .project-detail-logo-wrap {
+    margin: 0 auto;
+  }
+
+  .project-detail-badges,
+  .project-detail-actions {
+    justify-content: center;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .project-detail-hero {
+    padding: 100px 0 50px;
+  }
+
+  .project-detail-logo-wrap {
+    width: 138px;
+    height: 138px;
+    border-radius: 28px;
+  }
+
+  .project-detail-logo {
+    width: 84px;
+    height: 84px;
+  }
+
+  .project-detail-hero h1 {
+    font-size: clamp(2rem, 11vw, 3rem);
+  }
+
+  .project-detail-short-description {
+    font-size: 0.96rem;
+  }
+}
+
+/* ── Features and Future Features Grid ─────────────────── */
+.feature-list-grid,
+.future-list-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 992px) {
+  .feature-list-grid,
+  .future-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .feature-list-grid,
+  .future-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-item,
+  .future-feature-item {
+    padding: 16px;
+    border-radius: 18px;
+  }
+}
+
+/* ── How-To-Use Mobile Design ──────────────────────────── */
+@media (max-width: 640px) {
+  .how-to-list li {
+    align-items: flex-start;
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .step-number {
+    width: 32px;
+    height: 32px;
+    font-size: 0.86rem;
+  }
+}
+
+/* ── Screenshots Grid Responsiveness ───────────────────── */
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 640px) {
+  .screenshots-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot-card {
+    border-radius: 18px;
+  }
+}
+
+/* ── Project Meta Grid Responsiveness ──────────────────── */
+.project-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 992px) {
+  .project-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .project-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── About and Creator Grids ───────────────────────────── */
+.about-grid,
+.info-grid,
+.creator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (max-width: 768px) {
+  .about-grid,
+  .info-grid,
+  .creator-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Footer Responsive Design ──────────────────────────── */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer {
+    text-align: left;
+  }
+}

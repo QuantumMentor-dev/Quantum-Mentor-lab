@@ -1,0 +1,20 @@
+Issue: Missing default placeholder assets causing 404 network warnings
+Page: index.html, project.html, pages/privacy.html
+File: js/config.js
+Problem: placeholder-logo.png and placeholder-screenshot.png were referenced but missing in the assets folder.
+Fix Applied: Generated premium minimalist gradient logo and dark software UI mockup fallback images and saved them to assets/logos/ and assets/screenshots/.
+Status: Fixed
+
+Issue: XSS vulnerability risk due to innerHTML usage
+Page: index.html, project.html
+File: js/main.js, js/project-detail.js, js/filters.js
+Problem: Project card rendering, category badges, features lists, and page contents were constructed using innerHTML string templates.
+Fix Applied: Refactored all dynamic list rendering functions to use vanilla secure DOM APIs (createElement, textContent, replaceChildren, and appendChild).
+Status: Fixed
+
+Issue: Inline styles block CSP style hardening
+Page: about.html, contact.html, pages/privacy.html
+File: about.html, contact.html, pages/privacy.html, netlify.toml
+Problem: Inline style attributes (e.g. style="padding-top: 140px;") required setting 'unsafe-inline' in Content-Security-Policy style-src directive.
+Fix Applied: Migrated all page inline styles to unified CSS classes in css/style.css, and removed 'unsafe-inline' from style-src in netlify.toml.
+Status: Fixed

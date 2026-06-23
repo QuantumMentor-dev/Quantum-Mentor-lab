@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta -->
+  <title>Project Details — Quantum Mentor-Lab</title>
+  <meta name="description" content="Explore detailed features, usage instructions, screenshots, and downloads of Quantum Mentor-Lab projects.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project Details — Quantum Mentor-Lab">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logos/quantum-mentor-lab-logo.png">
+
+  <!-- Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── 1. Header / Navigation ─────────────────────────── -->
+  <header class="site-header">
+    <div class="container header-wrapper">
+      <a href="index.html" class="brand">
+        <img src="assets/logos/quantum-mentor-lab-logo.png" alt="Quantum Mentor-Lab Logo">
+        <span>Quantum Mentor-Lab</span>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="header-btn mobile-only">Contact Admin</a>
+      </nav>
+
+      <a href="contact.html" class="header-btn desktop-only">Contact Admin</a>
+    </div>
+  </header>
+
+  <!-- ── Main Area ──────────────────────────────────────── -->
+  <main>
+    <!-- ── 2. Project Hero Section ────────────────────────── -->
+    <section class="project-detail-hero">
+      <div class="container project-detail-hero-wrapper">
+
+        <div class="project-detail-logo-wrap">
+          <img id="projectLogo" src="assets/logos/placeholder-logo.png" alt="Project Logo" class="project-detail-logo">
+        </div>
+
+        <div class="project-detail-hero-content">
+          <div class="project-detail-badges">
+            <span id="projectType" class="detail-badge">Loading Type...</span>
+            <span id="projectPurpose" class="detail-badge">Loading Purpose...</span>
+            <span id="projectStatus" class="status-badge">Loading Status...</span>
+          </div>
+
+          <h1 id="projectName">Project Name</h1>
+          <p id="projectShortDescription" class="project-detail-short-description">Loading short description...</p>
+
+          <div id="projectHeroActions" class="project-detail-actions"></div>
+
+          <a href="index.html#projects" class="back-link">← Back to Projects</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── 3. Project Overview Section ────────────────────── -->
+    <section class="detail-section">
+      <div class="container detail-grid">
+        <div class="detail-main-card">
+          <h2>Project Overview</h2>
+          <p id="projectDescription">Loading detailed overview...</p>
+        </div>
+
+        <aside class="detail-side-card">
+          <h3>Purpose</h3>
+          <p id="projectPurposeText">Loading purpose summary...</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ── 4. Features Section ────────────────────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Current Features</span>
+          <h2>What This Project Includes</h2>
+          <p>Explore the main features already planned or built into this project.</p>
+        </div>
+
+        <div id="projectFeatures" class="feature-list-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 5. Future Features Section ──────────────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Future Updates</span>
+          <h2>New Features Planned</h2>
+          <p>These are the improvements and updates planned for this project.</p>
+        </div>
+
+        <div id="projectFutureFeatures" class="future-list-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 6. How to Use Section ──────────────────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Usage Guide</span>
+          <h2>How to Use This Project</h2>
+          <p>Follow these simple steps to understand or use this project correctly.</p>
+        </div>
+
+        <ol id="projectHowToUse" class="how-to-list"></ol>
+      </div>
+    </section>
+
+    <!-- ── 7. Screenshots / Preview Section ───────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Preview</span>
+          <h2>Screenshots and Visuals</h2>
+          <p>Preview screenshots, UI samples, or visual assets related to this project.</p>
+        </div>
+
+        <div id="projectScreenshots" class="screenshots-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 8. Download and Links Section ──────────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="detail-main-card">
+          <h2>Download, Visit, or Learn More</h2>
+          <p>Use the available buttons below to download, visit, or open related project links.</p>
+
+          <div id="projectLinks" class="project-link-grid"></div>
+          <div id="projectLinkStatus" class="project-link-status"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 9. Project Meta Information Section ────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="project-meta-panel">
+          <h2>Project Information</h2>
+
+          <div class="project-meta-grid">
+            <div class="meta-item">
+              <span>Project Type</span>
+              <strong id="metaProjectType">Loading...</strong>
+            </div>
+
+            <div class="meta-item">
+              <span>Purpose</span>
+              <strong id="metaProjectPurpose">Loading...</strong>
+            </div>
+
+            <div class="meta-item">
+              <span>Status</span>
+              <strong id="metaProjectStatus">Loading...</strong>
+            </div>
+
+            <div class="meta-item">
+              <span>Version</span>
+              <strong id="metaProjectVersion">Loading...</strong>
+            </div>
+
+            <div class="meta-item">
+              <span>Last Updated</span>
+              <strong id="metaProjectUpdated">Loading...</strong>
+            </div>
+
+            <div class="meta-item">
+              <span>Created Year</span>
+              <strong id="metaProjectYear">Loading...</strong>
+            </div>
+          </div>
+
+          <div id="projectTags" class="project-detail-tags"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 10. Related Projects Section ───────────────────── -->
+    <section class="detail-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Related Projects</span>
+          <h2>You May Also Explore</h2>
+          <p>Other projects with similar type, purpose, or category.</p>
+        </div>
+
+        <div id="relatedProjectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── 11. Contact / Support CTA Section ──────────────── -->
+    <section class="detail-section cta-section" id="contact-section">
+      <div class="container">
+        <div class="cta-card">
+          <span class="section-kicker">Support</span>
+          <h2>Need Help or Want Updates?</h2>
+          <p>Contact the admin, follow the available channels, or check back later for new features, downloads, and project updates.</p>
+
+          <div id="supportCtaButtons" class="cta-buttons"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── 12. Footer ─────────────────────────────────────── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      
+      <!-- Brand column -->
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <img src="assets/logos/quantum-mentor-lab-logo.png" alt="Quantum Mentor-Lab logo" class="footer-logo">
+          <span data-site-name>Quantum Mentor-Lab</span>
+        </div>
+        <p class="footer-desc">
+          A professional hub for all projects, tools, templates, extensions, and learning resources from the Quantum Mentor-Lab ecosystem.
+        </p>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-links-col">
+        <p class="footer-col-title">Quick Links</p>
+        <div class="footer-links-list">
+          <a href="index.html">Home</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about-section">About</a>
+          <a href="index.html#contact-section">Contact</a>
+          <a href="pages/privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div class="footer-links-col">
+        <p class="footer-col-title">Project Categories</p>
+        <div class="footer-links-list">
+          <a href="index.html#projects">Apps</a>
+          <a href="index.html#projects">Extensions</a>
+          <a href="index.html#projects">Websites</a>
+          <a href="index.html#projects">AI Tools</a>
+          <a href="index.html#projects">Templates</a>
+          <a href="index.html#projects">Books</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Quantum Mentor-Lab. All rights reserved.</span>
+      <span>Built with ❤️ for Creators & Developers</span>
+    </div>
+  </footer>
+
+  <!-- ── Scroll To Top ──────────────────────────────────── -->
+  <button class="scroll-top" id="scroll-top" type="button" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ── Scripts ────────────────────────────────────────── -->
+  <script src="js/config.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project-detail.js"></script>
+</body>
+</html>
